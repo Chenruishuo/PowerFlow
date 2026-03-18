@@ -1,0 +1,7 @@
+wandb
+outputs
+*.log
+__pycache__
+downloads
+*results
+checkpoints
