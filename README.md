@@ -2,9 +2,11 @@
 
 Official implementation of **PowerFlow: Unlocking the Dual Nature of LLMs via Principled Distribution Matching**.
 
-> 🎉 **Accepted at ICML 2026.**
->
-> 📄 Paper: [arXiv:2603.18363](https://arxiv.org/abs/2603.18363)
+<p align="center">
+  <a href="https://icml.cc/Conferences/2026"><img src="https://img.shields.io/badge/ICML-2026-blue?style=for-the-badge" alt="ICML 2026"></a>
+  <a href="https://arxiv.org/abs/2603.18363"><img src="https://img.shields.io/badge/arXiv-2603.18363-b31b1b?style=for-the-badge&logo=arxiv" alt="arXiv"></a>
+  <a href="https://hf.co/collections/crs25-tsinghua/powerflow"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow?style=for-the-badge" alt="Hugging Face"></a>
+</p>
 
 
 <p align="center">
