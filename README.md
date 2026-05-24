@@ -9,15 +9,17 @@ Official implementation of **PowerFlow: Unlocking the Dual Nature of LLMs via Pr
 </p>
 
 
-<p align="center">
-  <img src="figures/PowerFlow.png" alt="PowerFlow" style="width: 80%; max-width: 900px;" />
-  <br><em>Figure: High-level illustration of PowerFlow and its key components.</em>
-</p>
+<div align="center">
+  <img src="figures/PowerFlow.png" alt="PowerFlow" width="80%" />
+  <br/>
+  <em>Figure: High-level illustration of PowerFlow and its key components.</em>
+</div>
 
-<p align="center">
-  <img src="figures/algorithm.png" alt="PowerFlow algorithm" style="width: 80%; max-width: 900px;" />
-  <br><em>Figure: Overview of the PowerFlow objective and training pipeline.</em>
-</p>
+<div align="center">
+  <img src="figures/algorithm.png" alt="PowerFlow algorithm" width="80%" />
+  <br/>
+  <em>Figure: Overview of the PowerFlow objective and training pipeline.</em>
+</div>
 
 ## Released Models
 
